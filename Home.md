@@ -1,3 +1,5 @@
+* [[Recipes]]
+
 ## Public Sites using Cubes
 
 * [Sesam](http://sesam.ontwerpwedstrijden.nl)
