@@ -30,6 +30,10 @@ Main features:
 - Plugin system – change the plugin system to be more robust. See [#259](https://github.com/DataBrewery/cubes/issues/259)
 - Rethink namespaces ([#256](https://github.com/DataBrewery/cubes/issues/256)) – recursive structure is not very non-tech-user-friendly. Programmers will still be able to find a way how to hack around this potential limitation anyways.
 
+Important Changes:
+
+- Depreciate AggreationBrowser (in its current form)
+
 Nice to have:
 
 - Parameters – have a constant or externally provided variable parameters through workspace or browsing context (owner of browsers) to the expressions. Use case examples: currency conversions rates.
@@ -39,8 +43,13 @@ v1.3 – Drill-across
 -------------------
 
 - Drill-across ([#245](https://github.com/DataBrewery/cubes/issues/245), [#273](https://github.com/DataBrewery/cubes/issues/273))
-- New aggregation API
-- Depreciation of Browser
+Important Changes:
+
+Important Changes
+
+- New aggregation API – through the store or workspace
+- New Browser – as a state maintaining object for interactive browsing (for example in iPython notebook)
+
 
 v1.4
 ----
